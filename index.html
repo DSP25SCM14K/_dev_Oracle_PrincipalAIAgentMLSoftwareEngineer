@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dev Kumar | Principal AI Agent ML Software Engineer</title>
+    <meta
+      name="description"
+      content="Portfolio for Dev Kumar, a Principal AI Agent and ML software engineer building production agentic AI, RAG, GPU inference, LLMOps, and observable cloud platforms."
+    />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" as="image" href="assets/ai-agent-ml-platform-hero.png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="agent-canvas" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Dev Kumar home">
+        <span class="brand-mark">DK</span>
+        <span class="brand-text">Dev Kumar</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#systems">Runtime</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section-band">
+        <div class="hero-copy">
+          <p class="eyebrow">AI Agents / ML Platforms / LLMOps</p>
+          <h1>Agentic AI that ships with evidence.</h1>
+          <p class="hero-lede">
+            I build production AI platforms where LLM agents use tools, retrieve grounded context,
+            run through guardrails, and operate with latency, cost, reliability, and evaluation signals in view.
+          </p>
+          <div class="dynamic-line" aria-live="polite">
+            <span class="dynamic-label">Current focus</span>
+            <span id="typewriter" class="typewriter"></span>
+          </div>
+          <div class="hero-actions" aria-label="Profile links">
+            <a class="button primary" href="mailto:devkumar.dklv@gmail.com">Email Dev</a>
+            <a class="button ghost" href="https://github.com/devthedevil" target="_blank" rel="noreferrer">GitHub</a>
+            <a class="button ghost" href="https://leetcode.com/u/dev_kumar_dklv/" target="_blank" rel="noreferrer">LeetCode</a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Production AI agent and ML platform visual">
+          <img src="assets/ai-agent-ml-platform-hero.png" alt="Dark visual of agent nodes, retrieval layers, inference queues, and safety controls" />
+          <div class="visual-overlay">
+            <div class="pulse-chip chip-one">RAG + tools</div>
+            <div class="pulse-chip chip-two">Guardrails</div>
+            <div class="pulse-chip chip-three">LLMOps signals</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="metrics-strip" aria-label="Impact metrics">
+        <article>
+          <span class="metric-number" data-count="35">35</span><span class="metric-unit">%</span>
+          <p>higher GenAI recommendation accuracy</p>
+        </article>
+        <article>
+          <span class="metric-number" data-count="1000">1000</span><span class="metric-unit">+</span>
+          <p>daily users served by AI agent workflows</p>
+        </article>
+        <article>
+          <span class="metric-number" data-count="99">99</span><span class="metric-unit">%+</span>
+          <p>availability for production ML services</p>
+        </article>
+        <article>
+          <span class="metric-number" data-count="8">8</span><span class="metric-unit">+</span>
+          <p>years building distributed systems</p>
+        </article>
+      </section>
+
+      <section id="systems" class="section-band systems-section reveal">
+        <div class="section-heading">
+          <p class="eyebrow">Runtime model</p>
+          <h2>Production agent architecture for enterprise AI.</h2>
+          <p>
+            Useful agents need more than an impressive prompt. They need grounded retrieval, deterministic tool
+            contracts, inference backpressure, safety checks, regression evaluation, and traces that explain
+            why a workflow behaved the way it did.
+          </p>
+        </div>
+
+        <div class="architecture-layout">
+          <div class="architecture-diagram" aria-label="Production AI agent runtime diagram">
+            <svg viewBox="0 0 960 520" role="img" aria-labelledby="diagram-title diagram-desc">
+              <title id="diagram-title">Production AI agent runtime loop</title>
+              <desc id="diagram-desc">
+                User intent moves through retrieval, planning, guardrails, tool gateways, inference queues,
+                evaluation, observability, and rollout controls.
+              </desc>
+              <defs>
+                <linearGradient id="nodeGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#58f3df" />
+                  <stop offset="52%" stop-color="#9b7cff" />
+                  <stop offset="100%" stop-color="#ffb55e" />
+                </linearGradient>
+                <filter id="softGlow">
+                  <feGaussianBlur stdDeviation="5" result="blur" />
+                  <feMerge>
+                    <feMergeNode in="blur" />
+                    <feMergeNode in="SourceGraphic" />
+                  </feMerge>
+                </filter>
+              </defs>
+              <path class="diagram-path path-a" d="M125 135 C260 55, 335 105, 420 170 S585 260, 705 140" />
+              <path class="diagram-path path-b" d="M125 380 C260 470, 340 415, 430 350 S585 235, 705 360" />
+              <path class="diagram-path path-c" d="M485 260 C555 165, 660 170, 785 245" />
+              <path class="diagram-path path-d" d="M485 260 C575 330, 670 330, 785 245" />
+              <g class="diagram-node" transform="translate(56 90)">
+                <rect width="160" height="90" rx="8" />
+                <text x="80" y="36">Intent intake</text>
+                <text x="80" y="62">requests, APIs</text>
+              </g>
+              <g class="diagram-node" transform="translate(300 92)">
+                <rect width="170" height="96" rx="8" />
+                <text x="85" y="35">Context layer</text>
+                <text x="85" y="61">RAG + memory</text>
+              </g>
+              <g class="diagram-node core" transform="translate(394 220)">
+                <rect width="190" height="105" rx="8" />
+                <text x="95" y="39">Agent planner</text>
+                <text x="95" y="66">reason, route, act</text>
+              </g>
+              <g class="diagram-node" transform="translate(655 92)">
+                <rect width="170" height="96" rx="8" />
+                <text x="85" y="35">Tool gateway</text>
+                <text x="85" y="61">MCP + functions</text>
+              </g>
+              <g class="diagram-node" transform="translate(70 330)">
+                <rect width="170" height="96" rx="8" />
+                <text x="85" y="35">Inference queue</text>
+                <text x="85" y="61">batch, cache, scale</text>
+              </g>
+              <g class="diagram-node" transform="translate(625 318)">
+                <rect width="190" height="96" rx="8" />
+                <text x="95" y="35">Guardrails</text>
+                <text x="95" y="61">PII, injection, policy</text>
+              </g>
+              <g class="diagram-node output" transform="translate(756 201)">
+                <rect width="160" height="96" rx="8" />
+                <text x="80" y="35">Evaluation</text>
+                <text x="80" y="61">quality + drift</text>
+              </g>
+              <g class="audit-ring">
+                <circle cx="485" cy="263" r="180" />
+                <text x="485" y="64">traces + SLOs + rollout controls</text>
+              </g>
+            </svg>
+          </div>
+
+          <div class="systems-list">
+            <article class="system-tile">
+              <span>01</span>
+              <h3>Make agent behavior inspectable</h3>
+              <p>Planning, tool calls, context, retries, and final outputs are traced so teams can debug quality instead of guessing.</p>
+            </article>
+            <article class="system-tile">
+              <span>02</span>
+              <h3>Tune inference as a product</h3>
+              <p>Batching, queue depth, cache hit rate, GPU utilization, token cost, and p95/p99 latency guide practical serving decisions.</p>
+            </article>
+            <article class="system-tile">
+              <span>03</span>
+              <h3>Ship with safety rails</h3>
+              <p>Prompt injection checks, PII controls, least-privilege tools, eval gates, and rollback paths are designed into the runtime.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-band craft-section reveal">
+        <div class="section-heading">
+          <p class="eyebrow">Working style</p>
+          <h2>Research energy with production discipline.</h2>
+          <p>
+            I like the stretch where a model behavior turns into an owned system: the first eval set, the first
+            trace that explains a bad answer, the first queue-depth graph, and the moment the team can improve
+            the agent with evidence instead of vibes.
+          </p>
+        </div>
+        <div class="craft-grid">
+          <div class="craft-item">
+            <strong>Experiment with a scoreboard</strong>
+            <span>Prompt, retrieval, ranking, and model changes earn their way into production through evals and A/B evidence.</span>
+          </div>
+          <div class="craft-item">
+            <strong>Operate the invisible parts</strong>
+            <span>Latency percentiles, token usage, GPU saturation, cache behavior, and degradation paths are treated as design inputs.</span>
+          </div>
+          <div class="craft-item">
+            <strong>Keep tool use accountable</strong>
+            <span>Agents get narrow interfaces, scoped credentials, audit logs, and tests that make action-taking reliable.</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="section-band reveal">
+        <div class="section-heading">
+          <p class="eyebrow">Experience</p>
+          <h2>Production agentic AI, ML services, reliability, and platform engineering.</h2>
+        </div>
+        <div id="experience-list" class="experience-list"></div>
+      </section>
+
+      <section id="projects" class="section-band reveal">
+        <div class="section-heading projects-heading">
+          <div>
+            <p class="eyebrow">Projects</p>
+            <h2>Systems that show agentic AI, ML delivery, backend depth, and infrastructure range.</h2>
+          </div>
+          <div class="filter-bar" aria-label="Project filters">
+            <button class="filter-button active" data-filter="all" type="button">All</button>
+            <button class="filter-button" data-filter="agents" type="button">Agents</button>
+            <button class="filter-button" data-filter="ml" type="button">ML</button>
+            <button class="filter-button" data-filter="systems" type="button">Systems</button>
+            <button class="filter-button" data-filter="data" type="button">Data</button>
+          </div>
+        </div>
+        <div id="project-grid" class="project-grid"></div>
+      </section>
+
+      <section id="contact" class="section-band contact-section reveal">
+        <div class="contact-copy">
+          <p class="eyebrow">Contact</p>
+          <h2>Ready to build agent platforms that hold up beyond the demo.</h2>
+          <p>
+            I am interested in AI systems where model behavior, distributed systems, safety controls, and
+            operations meet in production.
+          </p>
+        </div>
+        <div class="contact-actions">
+          <a href="mailto:devkumar.dklv@gmail.com">devkumar.dklv@gmail.com</a>
+          <a href="tel:+13125328223">+1-312-532-8223</a>
+          <a href="https://github.com/devthedevil" target="_blank" rel="noreferrer">github.com/devthedevil</a>
+          <a href="https://leetcode.com/u/dev_kumar_dklv/" target="_blank" rel="noreferrer">leetcode.com/u/dev_kumar_dklv</a>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
